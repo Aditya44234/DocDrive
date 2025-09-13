@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.css"
+      rel="stylesheet"
+    />
+    <title>DocDrive - Secure Document Storage</title>
+  </head>
+  <body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
+    <!-- Navbar -->
+    <nav class="bg-white dark:bg-gray-800 shadow-md fixed w-full z-30">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-16">
+          <div class="flex-shrink-0 flex items-center">
+            <a href="/" class="flex items-center space-x-2">
+              <svg
+                class="w-8 h-8 text-blue-600 dark:text-blue-400"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M3 7v10a2 2 0 002 2h10a2 2 0 002-2V7m-8 4h4m-6 4h6"
+                ></path>
+              </svg>
+              <span class="font-bold text-xl tracking-wide select-none"
+                >DocDrive</span
+              >
+            </a>
+          </div>
+          <div class="hidden md:flex md:items-center md:space-x-8">
+            <a
+              href="#features"
+              class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition"
+              >Features</a
+            >
+            <a
+              href="#pricing"
+              class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition"
+              >Pricing</a
+            >
+            <a
+              href="/user/login"
+              class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 transition"
+              >Login</a
+            >
+            <a
+              href="/user/register"
+              class="px-4 py-2 rounded-md bg-blue-600 text-white hover:bg-blue-700 transition"
+              >Get Started</a
+            >
+          </div>
+          <div class="flex items-center md:hidden">
+            <button
+              id="mobile-menu-button"
+              class="text-gray-700 dark:text-gray-300 hover:text-blue-600 dark:hover:text-blue-400 focus:outline-none focus:ring-2 focus:ring-blue-600 rounded-md"
+            >
+              <svg
+                class="h-6 w-6"
+                stroke="currentColor"
+                fill="none"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-white dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700"
+      >
+        <a
+          href="#features"
+          class="block px-4 py-3 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-900 transition"
+          >Features</a
+        >
+        <a
+          href="#pricing"
+          class="block px-4 py-3 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-900 transition"
+          >Pricing</a
+        >
+        <a
+          href="/login"
+          class="block px-4 py-3 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-900 transition"
+          >Login</a
+        >
+        <a
+          href="/user/register"
+          class="block px-4 py-3 text-white bg-blue-600 hover:bg-blue-700 transition"
+          >Get Started</a
+        >
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-white dark:bg-gray-900">
+      <div
+        class="max-w-screen-xl px-4 py-20 mx-auto grid gap-12 md:grid-cols-12 lg:gap-24 lg:py-32"
+      >
+        <div class="md:col-span-7 flex flex-col justify-center">
+          <h1
+            class="text-4xl sm:text-5xl font-extrabold tracking-tight leading-tight mb-6 text-gray-900 dark:text-white"
+          >
+            Secure, Efficient, and Reliable Document Storage with
+            <span class="text-blue-600 dark:text-blue-400">DocDrive</span>
+          </h1>
+          <p
+            class="text-lg sm:text-xl font-light text-gray-600 dark:text-gray-300 mb-10 max-w-xl"
+          >
+            Store, manage, and access your important documents anytime, anywhere
+            — safe and easy.
+          </p>
+          <div class="flex space-x-4">
+            <a
+              href="/user/register"
+              class="inline-flex items-center px-8 py-3 bg-blue-600 text-white rounded-md text-lg font-semibold hover:bg-blue-700 focus:outline-none focus:ring-4 focus:ring-blue-300 dark:focus:ring-blue-800 transition"
+            >
+              Get Started
+              <svg
+                class="w-5 h-5 ml-2"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M17 8l4 4m0 0l-4 4m4-4H3"
+                ></path>
+              </svg>
+            </a>
+            <a
+              href="#features"
+              class="inline-flex items-center px-8 py-3 text-blue-600 border-2 border-blue-600 rounded-md text-lg font-semibold hover:bg-blue-600 hover:text-white focus:outline-none focus:ring-4 focus:ring-blue-300 dark:focus:ring-blue-800 transition"
+            >
+              Learn More
+            </a>
+          </div>
+        </div>
+        <div class="md:col-span-5 hidden md:flex justify-center items-center">
+          <img
+            src="https://cdn-icons-png.flaticon.com/512/7159/7159913.png"
+            alt="Document Storage Illustration"
+            class="w-full max-w-lg animate-fadeIn rounded-lg shadow-lg"
+          />
+        </div>
+      </div>
+    </section>
+
+    <style>
+      @keyframes fadeIn {
+        0% {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        100% {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .animate-fadeIn {
+        animation: fadeIn 1s ease forwards;
+      }
+    </style>
+
+    <!-- Features Section -->
+    <section id="features" class="bg-white dark:bg-gray-800 py-20">
+      <div class="max-w-7xl mx-auto px-6 md:px-8 lg:px-16">
+        <h2 class="text-3xl font-extrabold text-center mb-16">
+          Why Choose DocDrive?
+        </h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-5xl mx-auto">
+          <div class="text-center">
+            <svg
+              class="w-16 h-16 mx-auto mb-4 text-blue-600 dark:text-blue-400"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M3 17v2a2 2 0 002 2h14a2 2 0 002-2v-2M16 7h-1a4 4 0 00-8 0H7a2 2 0 00-2 2v2h14v-2a2 2 0 00-2-2z"
+              />
+            </svg>
+            <h3 class="text-xl font-semibold mb-2">Secure Storage</h3>
+            <p class="text-gray-600 dark:text-gray-400 max-w-sm mx-auto">
+              Your documents are encrypted with industry-leading standards
+              ensuring complete privacy and security.
+            </p>
+          </div>
+          <div class="text-center">
+            <svg
+              class="w-16 h-16 mx-auto mb-4 text-blue-600 dark:text-blue-400"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 17v-1a2 2 0 00-2-2H6v-2h1a2 2 0 002-2v-1m6 6v-1a2 2 0 00-2-2h-1v-2h1a2 2 0 002-2v-1"
+              />
+            </svg>
+            <h3 class="text-xl font-semibold mb-2">Easy Access</h3>
+            <p class="text-gray-600 dark:text-gray-400 max-w-sm mx-auto">
+              Access and manage your files from any device, anytime, with
+              seamless syncing and quick upload speeds.
+            </p>
+          </div>
+          <div class="text-center">
+            <svg
+              class="w-16 h-16 mx-auto mb-4 text-blue-600 dark:text-blue-400"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M12 11v3m0 0v1a3 3 0 01-3 3H8a3 3 0 01-3-3v-1m6-3v-1a3 3 0 013-3h1a3 3 0 013 3v1"
+              />
+            </svg>
+            <h3 class="text-xl font-semibold mb-2">Organized Workflow</h3>
+            <p class="text-gray-600 dark:text-gray-400 max-w-sm mx-auto">
+              Organize your documents easily with folders, smart tagging, and
+              document version control.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 dark:bg-gray-900 py-8 mt-20">
+      <div
+        class="max-w-7xl mx-auto px-6 md:px-8 lg:px-16 flex flex-col md:flex-row justify-between items-center text-gray-700 dark:text-gray-400 text-sm"
+      >
+        <p>© <%= new Date().getFullYear() %> DocDrive. All rights reserved.</p>
+        <div class="space-x-6 mt-4 md:mt-0">
+          <a
+            href="/privacy"
+            class="hover:text-blue-600 dark:hover:text-blue-400"
+            >Privacy Policy</a
+          >
+          <a href="/terms" class="hover:text-blue-600 dark:hover:text-blue-400"
+            >Terms of Service</a
+          >
+          <a
+            href="/contact"
+            class="hover:text-blue-600 dark:hover:text-blue-400"
+            >Contact Us</a
+          >
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile menu toggle script
+      document
+        .getElementById("mobile-menu-button")
+        .addEventListener("click", () => {
+          const menu = document.getElementById("mobile-menu");
+          menu.classList.toggle("hidden");
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@3.1.2/dist/flowbite.min.js"></script>
+  </body>
+</html>
